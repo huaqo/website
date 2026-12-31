@@ -1,4 +1,4 @@
-import cv from "./cv.json" with { type: "json" };
+import cv from "../data/cv.json" with { type: "json" };
 
 for (const entry of cv.filter(entry => entry.relevant)) {
   const years = document.createElement("span");

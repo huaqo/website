@@ -1,4 +1,4 @@
-import books from "./reading.json" with { type: "json"}
+import books from "../data/reading.json" with { type: "json"}
 
 const read = books.filter(book => book.rating != null).sort((a, b) => (b.read_date ?? "").localeCompare(a.read_date ?? ""));
 

@@ -1,4 +1,4 @@
-import music from "./music.json" with {type: "json"};
+import music from "../data/music.json" with {type: "json"};
 
 for (const { type, id } of music) {
   const player = document.createElement("iframe");

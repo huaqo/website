@@ -6,7 +6,7 @@ new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 }).addTo(map);
 
-const data = await fetch('./journeys.geojson').then(res => res.json());
+const data = await fetch('./data/journeys.geojson').then(res => res.json());
 
 const primary = getComputedStyle(document.documentElement).getPropertyValue('--heading').trim();
 
