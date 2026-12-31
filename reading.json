@@ -1,0 +1,1430 @@
+[
+  {
+    "title_german": "Der Schneeleopard",
+    "authors": [
+      "Tesson, Sylvain"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2021-10-22",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Das Labyrinth des Fauns",
+    "authors": [
+      "Funke, Cornelia"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2022-07-30",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Auslöschung",
+    "authors": [
+      "VanderMeer, Jeff"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2022-07-17",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Harry Potter und der Halbblutprinz",
+    "authors": [
+      "Rowling, J. K."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2022-02-22",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der unsichtbare Apfel",
+    "authors": [
+      "Gwisdek, Robert"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Corpus Delicti",
+    "authors": [
+      "Zeh, Juli"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Tschick",
+    "authors": [
+      "Herrndorf, Wolfgang"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2021-05-15",
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Spinner",
+    "authors": [
+      "Wells, Benedict"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-10-04",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Harry Potter und die Heiligtümer des Todes",
+    "authors": [
+      "Rowling, J. K."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2022-05-29",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Das Fabelbuch: von Aesop bis heute",
+    "authors": [
+      "Harrer, Irmgard"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Straße",
+    "authors": [
+      "McCarthy, Cormac"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2021-03-30",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Biographie des Hungers",
+    "authors": [
+      "Nothomb, Amélie"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Das Cafe am Rande der Welt",
+    "authors": [
+      "Strelecky, John P."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 1,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Harry Potter und der Orden des Phönix",
+    "authors": [
+      "Rowling, J. K."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2021-08-22",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Tintenherz",
+    "authors": [
+      "Funke, Cornelia"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-09-20",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Arrival: Die Hölle ist die Abwesenheit Gottes",
+    "authors": [
+      "Chiang, Ted"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2022-02-10",
+    "rating": 3,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1069166431",
+    "cover": "https://images.thalia.media/00/-/27e6ef2f665a40fbafcd7f585f517253/stories-of-your-life-and-others-taschenbuch-ted-chiang-englisch.jpeg"
+  },
+  {
+    "title_german": "Harry Potter und der Feuerkelch",
+    "authors": [
+      "Rowling, J. K."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2021-04-06",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Harry Potter und der Gefangene von Askaban",
+    "authors": [
+      "Rowling, J. K."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-12-27",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Harry Potter und die Kammer des Schreckens",
+    "authors": [
+      "Rowling, J. K."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-10-21",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Harry Potter und der Stein der Weisen",
+    "authors": [
+      "Rowling, J. K."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-10-10",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "In die Wildnis",
+    "authors": [
+      "Krakauer, Jon"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2024-12-18",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Vorleser",
+    "authors": [
+      "Schlink, Bernhard"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-09-24",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Kinder Húrins",
+    "authors": [
+      "Tolkien, J. R. R."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2023-11-29",
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Fabian",
+    "authors": [
+      "Kästner, Erich"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2022-01-14",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Alchimist",
+    "authors": [
+      "Coelho, Paulo"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2021-03-28",
+    "rating": 1,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1001038713",
+    "cover": "https://images.thalia.media/00/-/cdeaa132dba4467ab0194c38798dbedb/der-alchimist-taschenbuch-paulo-coelho.jpeg"
+  },
+  {
+    "title_german": "Die Taube",
+    "authors": [
+      "Süskind, Patrick"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-11-29",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Hatched",
+    "authors": [
+      "Paulsen, Gary"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Naokos Lächeln",
+    "authors": [
+      "Murakami, Haruki"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2025-08-03",
+    "rating": 1,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Das Parfum",
+    "authors": [
+      "Süskind, Patrick"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2020-11-15",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Club der toten Dichter",
+    "authors": [
+      "Kleinbaum, N. H."
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Junge, der die Welt verändern konnte",
+    "authors": [
+      "Swartz, Aaron"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2023-01-21",
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Vegetarierin",
+    "authors": [
+      "Kang, Han"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2025-08-10",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Report der Magd",
+    "authors": [
+      "Atwood, Margaret"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2024-12-27",
+    "rating": 5,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1003168756",
+    "cover": "https://images.thalia.media/00/-/fce293c6bd484b7ab9251c11c573aefe/the-handmaid-s-tale-taschenbuch-margaret-atwood-englisch.jpeg"
+  },
+  {
+    "title_german": "Shogun",
+    "authors": [
+      "Clavell, James"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2024-01-14",
+    "rating": 4,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1070544861",
+    "cover": "https://images.thalia.media/00/-/5978c9c5bd764dbd99c343a36927b5a3/shogun-taschenbuch-james-clavell.jpeg"
+  },
+  {
+    "title_german": "Momo",
+    "authors": [
+      "Ende, Michael"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2021-03-01",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der große Gatsby",
+    "authors": [
+      "Fitzgerald, F. Scott"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 3,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1072579148",
+    "cover": "https://images.thalia.media/00/-/377ef5a914bf4895acf3a2da6ba33ef7/the-great-gatsby-taschenbuch-f-scott-fitzgerald-englisch.jpeg"
+  },
+  {
+    "title_german": "Homo faber",
+    "authors": [
+      "Frisch, Max"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000405057",
+    "cover": "https://images.thalia.media/00/-/5807082c9cc1428a82933abc93cd3411/homo-faber-taschenbuch-max-frisch.jpeg"
+  },
+  {
+    "title_german": "Faust: eine Tragödie erster Teil",
+    "authors": [
+      "Goethe, Johann Wolfgang von"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "The Old Man and the Sea",
+    "authors": [
+      "Hemingway, Ernest"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "A Moveable Feast",
+    "authors": [
+      "Hemingway, Ernest"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Unterm Rad",
+    "authors": [
+      "Hesse, Hermann"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2021-11-11",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Demian",
+    "authors": [
+      "Hesse, Hermann"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Siddhartha",
+    "authors": [
+      "Hesse, Hermann"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2020-10-27",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Steppenwolf",
+    "authors": [
+      "Hesse, Hermann"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Heimkehr",
+    "authors": [
+      "Hesse, Hermann"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2022-07-18",
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Verwandlung",
+    "authors": [
+      "Kafka, Franz"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Brief an den Vater",
+    "authors": [
+      "Kafka, Franz"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2024-07-30",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Process",
+    "authors": [
+      "Kafka, Franz"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2021-01-27",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der 35. Mai oder Konrad reitet in die Südsee",
+    "authors": [
+      "Kästner, Erich"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Als ich ein kleiner Junge war",
+    "authors": [
+      "Kästner, Erich"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2024-07-30",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Solaris",
+    "authors": [
+      "Lem, Stanisław"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2021-01-22",
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Nathan der Weise",
+    "authors": [
+      "Lessing, Gotthold Ephraim"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Brüder Löwenherz",
+    "authors": [
+      "Lindgren, Astrid"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Doktor Dolittle und seine Tiere",
+    "authors": [
+      "Lofting, Hugh"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Mein Katalonien",
+    "authors": [
+      "Orwell, George"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2024-12-22",
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Farm der Tiere",
+    "authors": [
+      "Orwell, George"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-10-12",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "1984",
+    "authors": [
+      "Orwell, George"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Pate",
+    "authors": [
+      "Puzo, Mario"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Im Westen nichts Neues",
+    "authors": [
+      "Remarque, Erich Maria"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2020-10-24",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der kleine Prinz",
+    "authors": [
+      "Saint-Exupéry, Antoine de"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Räuber",
+    "authors": [
+      "Schiller, Friedrich"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 2,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Kontrabaß",
+    "authors": [
+      "Süskind, Patrick"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2021-04-06",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Walden",
+    "authors": [
+      "Thoreau, Henry David"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Stoner",
+    "authors": [
+      "Williams, John"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2025-08-09",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Wüstenplanet",
+    "authors": [
+      "Herbert, Frank"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1019479238",
+    "cover": "https://images.thalia.media/00/-/f221d3b3e6b8496dbdbe5e77c7d703f2/dune-taschenbuch-frank-herbert-englisch.jpeg"
+  },
+  {
+    "title_german": "Krabat",
+    "authors": [
+      "Preußler, Otfried"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2020-09-13",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Entdeckung der Langsamkeit",
+    "authors": [
+      "Nadolny, Sten"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000347580",
+    "cover": "https://images.thalia.media/00/-/40f4461c8f364c45b6006960ef9d5c0b/die-entdeckung-der-langsamkeit-taschenbuch-sten-nadolny.jpeg"
+  },
+  {
+    "title_german": "Montauk",
+    "authors": [
+      "Frisch, Max"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000400852",
+    "cover": "https://images.thalia.media/00/-/2e8885ce066647cbbe30a9a149d53066/montauk-taschenbuch-max-frisch.jpeg"
+  },
+  {
+    "title_german": "Platero und ich",
+    "authors": [
+      "Jiménez, Juan Ramón"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1028811000",
+    "cover": "https://images.thalia.media/00/-/90d94dfd30bf409496a19ca1e0274f10/platero-y-yo-taschenbuch-juan-ramon-jimenez-spanisch.jpeg"
+  },
+  {
+    "title_german": "Klara und die Sonne",
+    "authors": [
+      "Ishiguro, Kazuo"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1061576737",
+    "cover": "https://images.thalia.media/00/-/d4b9a318062b418eb4e0cd9c08936542/klara-and-the-sun-taschenbuch-kazuo-ishiguro-englisch.jpeg"
+  },
+  {
+    "title_german": "Menschenwerk",
+    "authors": [
+      "Kang, Han"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1052863800",
+    "cover": "https://images.thalia.media/00/-/5abbef0f237d4ae99424c544dcabe972/menschenwerk-taschenbuch-han-kang.jpeg"
+  },
+  {
+    "title_german": "Früchte des Zorns",
+    "authors": [
+      "Steinbeck, John"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1043076442",
+    "cover": "https://images.thalia.media/00/-/0d6baf6359cb4ccf8324a7aa02f0c596/the-grapes-of-wrath-taschenbuch-john-steinbeck-englisch.jpeg"
+  },
+  {
+    "title_german": "Die Elenden",
+    "authors": [
+      "Hugo, Victor"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000236638",
+    "cover": "https://images.thalia.media/00/-/2ffd593ca22043e2b8b21c7749c88c34/die-elenden-les-miserables-taschenbuch-victor-hugo.jpeg"
+  },
+  {
+    "title_german": "Das Schloß",
+    "authors": [
+      "Kafka, Franz"
+    ],
+    "wishlist": true,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000819704",
+    "cover": "https://images.thalia.media/00/-/ecdadd4011ea44638d1b9d5ecbabd802/das-schloss-taschenbuch-franz-kafka.jpeg"
+  },
+  {
+    "title_german": "Der Verschollene",
+    "authors": [
+      "Kafka, Franz"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000327630",
+    "cover": "https://images.thalia.media/00/-/3741839acef649b183c5a774db15ac11/der-verschollene-taschenbuch-franz-kafka.jpeg"
+  },
+  {
+    "title_german": "Der Graf von Monte Christo",
+    "authors": [
+      "Dumas, Alexandre"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1011390101",
+    "cover": "https://images.thalia.media/00/-/cb65182551ff4d74a56f039bc99055db/der-graf-von-monte-christo-taschenbuch-alexandre-dumas.jpeg"
+  },
+  {
+    "title_german": "Ronja Räubertochter",
+    "authors": [
+      "Lindgren, Astrid"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000325447",
+    "cover": "https://images.thalia.media/00/-/4337a5d6e9804b31b7fed5922d1889c9/ronja-raeubertochter-gebundene-ausgabe-astrid-lindgren.jpeg"
+  },
+  {
+    "title_german": "Der Passagier",
+    "authors": [
+      "McCarthy, Cormac"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1015656319",
+    "cover": "https://images.thalia.media/00/-/65dcfa4d14e243859e64eb925ff285c3/mccarthy-c-passenger-taschenbuch-cormac-mccarthy-englisch.jpeg"
+  },
+  {
+    "title_german": "Die unendliche Geschichte",
+    "authors": [
+      "Ende, Michael"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der seltsame Fall des Dr. Jekyll und Mr. Hyde",
+    "authors": [
+      "Stevenson, Robert Louis"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1001562441",
+    "cover": "https://images.thalia.media/00/-/1d688bee17a342e7a1d9cf5c84a7fac3/the-strange-case-of-dr-jekyll-and-mr-hyde-and-other-tales-taschenbuch-robert-louis-stevenson-englisch.jpeg"
+  },
+  {
+    "title_german": "Terror",
+    "authors": [
+      "Simmons, Dan"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1047879146",
+    "cover": "https://images.thalia.media/00/-/319b25e3dadb4921bd2d81b9ff6193f3/the-terror-taschenbuch-dan-simmons-englisch.jpeg"
+  },
+  {
+    "title_german": "Neulich in Neukölln",
+    "authors": [
+      "Hannemann, Uli"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Frankenstein",
+    "authors": [
+      "Shelley, Mary"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2026-09-19",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Schönen und Verdammten",
+    "authors": [
+      "Fitzgerald, F. Scott"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1002426841",
+    "cover": "https://images.thalia.media/00/-/fed9d58f373648d8bc0a28420d24d2e9/the-beautiful-and-damned-taschenbuch-f-scott-fitzgerald-englisch.jpeg"
+  },
+  {
+    "title_german": "Ich",
+    "authors": [
+      "Waechter, Philip"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Abenteuer des Tom Sawyer",
+    "authors": [
+      "Twain, Mark"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Moby-Dick oder Der Wal",
+    "authors": [
+      "Melville, Herman"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1001453301",
+    "cover": "https://images.thalia.media/00/-/66e4ff6c21994d928b27c5fe7348bb2d/moby-dick-taschenbuch-herman-melville-englisch.jpeg"
+  },
+  {
+    "title_german": "Jakob der Lügner",
+    "authors": [
+      "Becker, Jurek"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000400855",
+    "cover": "https://images.thalia.media/00/-/04b116bb3f2346f1945d628520678c12/jakob-der-luegner-taschenbuch-jurek-becker.jpeg"
+  },
+  {
+    "title_german": "Wer die Nachtigall stört",
+    "authors": [
+      "Lee, Harper"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1034728595",
+    "cover": "https://images.thalia.media/00/-/4a70cbfe3bcd482fab39e17defecc5ee/to-kill-a-mockingbird-1-verlag-moritz-diesterweg-in-westermann-bildungsmedien.jpeg"
+  },
+  {
+    "title_german": "Die Geschichte von Herrn Sommer",
+    "authors": [
+      "Süskind, Patrick"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000176164",
+    "cover": "https://images.thalia.media/00/-/f37fe4c7fde24e31aa59458e2526b735/die-geschichte-von-herrn-sommer-taschenbuch-patrick-sueskind.jpeg"
+  },
+  {
+    "title_german": "Drei Geschichten und eine Betrachtung",
+    "authors": [
+      "Süskind, Patrick"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Don Quijote von der Mancha",
+    "authors": [
+      "Cervantes, Miguel de"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1035890102",
+    "cover": "https://images.thalia.media/00/-/8cb7ccba9ddc49afa184ef899f645ab9/don-quijote-von-der-mancha-teil-i-und-ii-taschenbuch-miguel-de-cervantes-saavedra.jpeg"
+  },
+  {
+    "title_german": "Der Zauberberg",
+    "authors": [
+      "Mann, Thomas"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1076180189",
+    "cover": "https://images.thalia.media/00/-/9067f454b48f45358ecceabc2d122ebe/der-zauberberg-gebundene-ausgabe-thomas-mann.jpeg"
+  },
+  {
+    "title_german": "Augustus",
+    "authors": [
+      "Williams, John"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Abendröte im Westen",
+    "authors": [
+      "McCarthy, Cormac"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1062242796",
+    "cover": "https://images.thalia.media/00/-/576d4d72d2c044189fe82532cb0b3e07/blood-meridian-taschenbuch-cormac-mccarthy-englisch.jpeg"
+  },
+  {
+    "title_german": "Arc de Triomphe",
+    "authors": [
+      "Remarque, Erich Maria"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1045261622",
+    "cover": "https://images.thalia.media/00/-/80bb0431b72344beb452afc4e3d63df6/arc-de-triomphe-taschenbuch-erich-maria-remarque.jpeg"
+  },
+  {
+    "title_german": "Das Bildnis des Dorian Gray",
+    "authors": [
+      "Wilde, Oscar"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1001575848",
+    "cover": "https://images.thalia.media/00/-/f5e119b92a4143bfb2d62187d6492f27/the-picture-of-dorian-gray-taschenbuch-oscar-wilde-englisch.jpeg"
+  },
+  {
+    "title_german": "Die Abenteuer des Huckleberry Finn",
+    "authors": [
+      "Twain, Mark"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Narziss und Goldmund",
+    "authors": [
+      "Hesse, Hermann"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000425406",
+    "cover": "https://images.thalia.media/00/-/25572743448d4a228f024caf464c2357/narziss-und-goldmund-taschenbuch-hermann-hesse.jpeg"
+  },
+  {
+    "title_german": "Amerika - Roman",
+    "authors": [
+      "Kafka, Franz"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000893547",
+    "cover": "https://images.thalia.media/00/-/dc380c6b621a4779966ef8511fd9e0a8/amerika-taschenbuch-franz-kafka.jpeg"
+  },
+  {
+    "title_german": "Der seltsame Fall des Benjamin Button",
+    "authors": [
+      "Fitzgerald, F. Scott"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 4,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1001357421",
+    "cover": "https://images.thalia.media/00/-/e402e0e42d4a4f5b87262eae1c69fe63/the-curious-case-of-benjamin-button-taschenbuch-f-scott-fitzgerald-englisch.jpeg"
+  },
+  {
+    "title_german": "Ruf der Wildnis",
+    "authors": [
+      "London, Jack"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Fahrenheit 451",
+    "authors": [
+      "Bradbury, Ray"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2026-11-27",
+    "rating": 3,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1034081850",
+    "cover": "https://images.thalia.media/00/-/f5c6987febbc4aeb8a0e7a16af01fb09/fahrenheit-451-klett-sprachen-gmbh.jpeg"
+  },
+  {
+    "title_german": "Das Glasperlenspiel",
+    "authors": [
+      "Hesse, Hermann"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000425390",
+    "cover": "https://images.thalia.media/00/-/437296ab247f453fae724d96e26b9b12/das-glasperlenspiel-taschenbuch-hermann-hesse.jpeg"
+  },
+  {
+    "title_german": "Tagebuch",
+    "authors": [
+      "Frank, Anne"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000367495",
+    "cover": "https://images.thalia.media/00/-/98e1ab529c224f77890f21028fb9db4f/tagebuch-taschenbuch-anne-frank.jpeg"
+  },
+  {
+    "title_german": "Der Hobbit",
+    "authors": [
+      "Tolkien, J. R. R."
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Zeitmaschine",
+    "authors": [
+      "Wells, H. G."
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Der Gang vor die Hunde",
+    "authors": [
+      "Kästner, Erich"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die kleine Raupe Nimmersatt",
+    "authors": [
+      "Carle, Eric"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2026-08-22",
+    "rating": 5,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1001303154",
+    "cover": "https://images.thalia.media/00/-/72fb880ba90844c7a434417c7582dd1a/the-very-hungry-caterpillar-gebundene-ausgabe-eric-carle-englisch.jpeg"
+  },
+  {
+    "title_german": "Tod in Venedig",
+    "authors": [
+      "Mann, Thomas"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000375457",
+    "cover": "https://images.thalia.media/00/-/9e42ef7082e44252a32f674b1fc3b214/der-tod-in-venedig-und-andere-erzaehlungen-taschenbuch-thomas-mann.jpeg"
+  },
+  {
+    "title_german": "Über Liebe und Tod",
+    "authors": [
+      "Süskind, Patrick"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Butcher’s Crossing",
+    "authors": [
+      "Williams, John"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": "2026-10-11",
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Mrs Dalloway",
+    "authors": [
+      "Woolf, Virginia"
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1072631443",
+    "cover": "https://images.thalia.media/00/-/45725f8250db4d2e86550e03e56ed521/mrs-dalloway-gebundene-ausgabe-virginia-woolf-englisch.jpeg"
+  },
+  {
+    "title_german": "Schuld und Sühne",
+    "authors": [
+      "Dostojewskij, Fjodor M."
+    ],
+    "wishlist": false,
+    "shelved": true,
+    "read_date": null,
+    "rating": null,
+    "thalia": "https://www.thalia.de/shop/home/artikeldetails/A1000211639",
+    "cover": "https://images.thalia.media/00/-/bb0573989f5f4b9ca2d545bdd84c0b79/schuld-und-suehne-taschenbuch-fjodor-m-dostojewski.jpeg"
+  },
+  {
+    "title_german": "Journeyman",
+    "authors": [
+      "Körner, Fabian Sixtus"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 1,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Das Kapital",
+    "authors": [
+      "Marx, Karl"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 5,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Die Kunst des Liebens",
+    "authors": [
+      "Fromm, Erich"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 4,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Haben oder Sein",
+    "authors": [
+      "Fromm, Erich"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": null,
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  },
+  {
+    "title_german": "Wege aus einer kranken Gesellschaft",
+    "authors": [
+      "Fromm, Erich"
+    ],
+    "wishlist": false,
+    "shelved": false,
+    "read_date": "2025-01-01",
+    "rating": 3,
+    "thalia": null,
+    "cover": null
+  }
+]
