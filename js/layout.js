@@ -3,7 +3,7 @@ header.innerHTML = `
   <nav>
     <a href="cv.html">Lebenslauf</a>
     <a href="art.html">Kunst</a>
-    <a href="reading.html">Bücher</a>
+    <a href="reading.html">Lesen</a>
     <a href="journeys.html">Reisen</a>
   </nav>
 `;
